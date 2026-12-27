@@ -1,0 +1,12 @@
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /videos                   --> main.main.func1 (5 handlers)
+[GIN-debug] POST   /videos                   --> main.main.func2 (5 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[25 Dec 26 11:40 WAT] - [GET] ::1 /videos 200 [323.119µs] 
+[25 Dec 26 11:40 WAT] - [POST] ::1 /videos 200 [736.998µs] 
+[25 Dec 26 11:41 WAT] - [GET] ::1 /videos 200 [637.697µs] 
